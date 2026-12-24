@@ -51,7 +51,7 @@ class BaseProvider(ABC):
     # ── Shared setup helpers ─────────────────────────────────────────────────
 
     def _load_prompts(self, prompt_dir: str = "./Prompts", prompt_type: str = "ZeroShot") -> None:
-        """Read all prompt markdown files into instance attributes."""
+        """Read the three prompt template files (.txt) into instance attributes."""
         self.prompt_type = prompt_type
         self.system_prompt          = self._read_file(f"{prompt_dir}/{prompt_type}/system_prompt.txt")
         self.user_prompt            = self._read_file(f"{prompt_dir}/{prompt_type}/user_prompt_w_memory.txt")

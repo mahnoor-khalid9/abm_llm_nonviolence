@@ -43,7 +43,7 @@ def build_provider(
     Parameters
     ----------
     provider    : one of PROVIDERS
-    prompt_dir  : directory containing the .md prompt files
+    prompt_dir  : directory containing the prompt template folders (ZeroShot/, CoT/)
     use_memory  : passed through to ask_activist_position(); stored here for
                   convenience so callers don't have to repeat it every call
     **kwargs    : forwarded to the provider constructor (model name, temperature, etc.)

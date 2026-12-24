@@ -54,7 +54,7 @@ class VLLMProvider(BaseProvider):
     base_url     : vLLM server URL. None = auto-scan ports.
     port_start   : Start of port scan range.
     port_end     : End of port scan range.
-    prompt_dir   : Directory containing prompt markdown files.
+    prompt_dir   : Directory containing the prompt template folders.
     prompt_type  : Subdirectory under prompt_dir (ZeroShot / CoT).
     temperature  : Sampling temperature. 0.0 = greedy.
     max_tokens   : Max output tokens.
