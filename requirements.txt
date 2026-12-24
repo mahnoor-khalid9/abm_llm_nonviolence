@@ -1,0 +1,31 @@
+# pyabm-llm: https://github.com/mahnoor-khalid9/abm_llm_nonviolence
+# Python 3.11. Versions are those of the environment used for the reported runs.
+#
+# Simulation with Ollama or a closed-weight API, the notebooks and the analysis:
+#   python -m pip install -r requirements.txt
+#
+# To also serve open-weight models yourself (Linux with an NVIDIA GPU), add:
+#   python -m pip install vllm==0.18.0 transformers==4.57.6 accelerate==1.13.0 bitsandbytes==0.49.2
+# vllm 0.18.0 installs torch 2.10.0, the version used for the reported runs.
+# accelerate and bitsandbytes are only needed for --provider huggingface.
+
+# Simulation
+Mesa==2.4.0
+numpy==2.2.6
+pandas==3.0.1
+scipy==1.17.1
+matplotlib==3.10.8
+
+# LLM interface (prompts, output validation, HTTP to vLLM and Ollama)
+pydantic==2.12.5
+Jinja2==3.1.6
+requests==2.33.0
+
+# Closed-weight API clients
+openai==2.24.0
+anthropic==0.86.0
+google-genai          # not in the environment of the reported runs, so not pinned
+
+# Analysis notebooks
+seaborn==0.13.2       # not in the environment of the reported runs
+ipykernel==7.2.0

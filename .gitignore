@@ -1,0 +1,113 @@
+# =============================================================================
+# .gitignore — NV Resistance ABM-LLM Simulation
+# =============================================================================
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+venv_gandhian_abm/
+abm-llm/
+
+# ── Environment variables (API keys — never commit these) ─────────────────────
+.env
+.env.local
+.env.*
+!.env.example
+*.env
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Simulation logs and outputs ───────────────────────────────────────────────
+SimulationLogs/
+NVResistance_BatchResults*/
+logs/
+vllm_local.log
+*.db
+*.dill
+
+# ── HuggingFace model weights (large files — use HF Hub instead) ──────────────
+hf_cache/
+offload/
+*.bin
+*.safetensors
+*.gguf
+*.ggml
+models/
+
+# ── Analysis outputs ──────────────────────────────────────────────────────────
+Analysis/outputs/
+Analysis/*.csv
+Analysis/*.xlsx
+*.png
+*.pdf
+Analysis/plots/
+Analysis/Visuals/
+Analysis/**/*.tif
+# README figures are part of the release
+!docs/
+!docs/*.png
+Analysis/**/*.tiff
+Analysis/table_*.tex
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Build artifacts ───────────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# ── SLURM job outputs (keep slurm scripts, ignore job output files) ────────────
+slurm/logs/
+logs/slurm_*.out
+logs/slurm_*.err
+logs/array_*.out
+logs/array_*.err
+logs/vllm_*.log
+
+# ── Secrets and tokens ────────────────────────────────────────────────────────
+*.pem
+*.key
+secrets.yaml
+secrets.json
+
+# ── Unused / historical files (kept locally, excluded from the release) ───────
+LLM/providers/config.yaml
+LLM/providers/huggingface_config.yaml
+README_attention.md
+Prompts/CoT/user_prompt_w_memory_x.md
+slurm/install_flash_attention.sh
+slurm/run_unity.slurm
+non_voilent.ipynb
+parallel_processing.ipynb
