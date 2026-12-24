@@ -54,8 +54,8 @@ as in the reported runs, so Qwen3 answers without a reasoning phase. Pass
 ## Prompt selection
 
 [ZeroShot](../Prompts/ZeroShot/) and [CoT](../Prompts/CoT/) each contain
-`system_prompt.md`, `user_prompt_w_memory.md` and
-`user_prompt_wo_memory.md`. The loader reads all three. The memory flag
+`system_prompt.txt`, `user_prompt_w_memory.txt` and
+`user_prompt_wo_memory.txt`. The loader reads all three. The memory flag
 selects the user template. Jinja2 renders the context and any memory.
 The default `ChatModel` uses memory; `run_cluster.py --memory stateless`
 turns it off. Record the actual template contents or hashes with each run.

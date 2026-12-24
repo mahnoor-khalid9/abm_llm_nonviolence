@@ -53,9 +53,9 @@ class BaseProvider(ABC):
     def _load_prompts(self, prompt_dir: str = "./Prompts", prompt_type: str = "ZeroShot") -> None:
         """Read all prompt markdown files into instance attributes."""
         self.prompt_type = prompt_type
-        self.system_prompt          = self._read_file(f"{prompt_dir}/{prompt_type}/system_prompt.md")
-        self.user_prompt            = self._read_file(f"{prompt_dir}/{prompt_type}/user_prompt_w_memory.md")
-        self.user_prompt_no_memory  = self._read_file(f"{prompt_dir}/{prompt_type}/user_prompt_wo_memory.md")
+        self.system_prompt          = self._read_file(f"{prompt_dir}/{prompt_type}/system_prompt.txt")
+        self.user_prompt            = self._read_file(f"{prompt_dir}/{prompt_type}/user_prompt_w_memory.txt")
+        self.user_prompt_no_memory  = self._read_file(f"{prompt_dir}/{prompt_type}/user_prompt_wo_memory.txt")
         self.temperature = 0.0
         self.top_p = 1.0
 

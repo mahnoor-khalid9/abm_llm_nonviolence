@@ -185,7 +185,7 @@ In these runs, above about 1% peak participation (log₁₀ ≥ 0), the LLM-guid
 │   └── providers/              vllm_provider, huggingface, ollama, openai_provider, gemini, anthropic_provider
 │
 ├── Prompts/
-│   ├── ZeroShot/               system_prompt.md, user_prompt_w_memory.md, user_prompt_wo_memory.md
+│   ├── ZeroShot/               system_prompt.txt, user_prompt_w_memory.txt, user_prompt_wo_memory.txt
 │   └── CoT/                    same, plus a "reasoning" block (observation, strategic_intent)
 │
 ├── Logging/                    LogConfig (all output paths) + pickle-safe SimLogger
