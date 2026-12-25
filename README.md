@@ -194,6 +194,8 @@ In these runs, above about 1% peak participation (log₁₀ ≥ 0), the LLM-guid
 ├── docs/                       Figures used in this README
 │
 ├── .env.example                Template for credentials and machine settings (copy to .env)
+├── CITATION.cff                How to cite this code (GitHub "Cite this repository")
+├── LICENSE                     MIT License
 └── requirements.txt            Pinned dependencies; its header gives the vLLM GPU install line
 ```
 
@@ -481,6 +483,11 @@ Never commit `.env`, job logs, simulation output or virtual environments;
 - **Another prompting method:** add a folder under `Prompts/`, add a matching output schema, and pass its name as `prompt_type`.
 - **Another persona or leadership style:** edit the role and persona sections of the system prompt. The rest of the pipeline stays the same.
 - **More reasoning agents:** the same context and memory layers can be reused to make pillars or police LLM-driven, so the regime side also reasons.
+
+## Citing and license
+
+To cite this code, use the "Cite this repository" button on GitHub, which reads
+[CITATION.cff](CITATION.cff). The code is released under the [MIT License](LICENSE).
 
 ## References
 

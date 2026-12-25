@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "A Hybrid Generative Agent-Based Model of Nonviolent Resistance"
+type: software
+authors:
+  - given-names: Mahnoor
+    family-names: Khalid
+    affiliation: "Department of Electrical and Computer Engineering, University of Massachusetts Dartmouth"
+    orcid: "https://orcid.org/0009-0004-9535-609X"
+  - given-names: Hang
+    family-names: Dinh
+    affiliation: "Department of Computer and Information Sciences, Indiana University South Bend"
+    website: "https://htdinh.pages.iu.edu/"
+  - given-names: Lance
+    family-names: Fiondella
+    affiliation: "Department of Electrical and Computer Engineering, University of Massachusetts Dartmouth"
+    website: "https://lfiondella.sites.umassd.edu/"
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/mahnoor-khalid9/abm_llm_nonviolence"
+abstract: >-
+  An agent-based model of nonviolent resistance, built with Mesa, in which
+  activist agents choose which pillar of regime support to target using a
+  large language model (zero-shot or chain-of-thought prompting). Includes
+  rule-based baseline strategies, a batch runner, SLURM scripts and the
+  analysis used for the manuscript figures.
+keywords:
+  - agent-based model
+  - nonviolent resistance
+  - large language models
+  - generative agents
+  - Mesa
+references:
+  - type: article
+    title: "A dynamic model of nonviolent resistance strategy"
+    authors:
+      - given-names: Erica
+        family-names: Chenoweth
+      - given-names: Andrew
+        family-names: Hocking
+      - given-names: Zoe
+        family-names: Marks
+    journal: "PLOS ONE"
+    volume: 17
+    issue: 7
+    start: e0269976
+    year: 2022
+    doi: 10.1371/journal.pone.0269976
